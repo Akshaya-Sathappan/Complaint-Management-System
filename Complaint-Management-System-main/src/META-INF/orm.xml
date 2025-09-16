@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ORM Mapping for Complaint-related queries.
+  This file defines reusable named queries that can be invoked
+  in DAOs or repositories for complaint lookups.
+-->
+<entity-mappings version="1.0"
+    xmlns="http://java.sun.com/xml/ns/persistence/orm"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://java.sun.com/xml/ns/persistence/orm http://java.sun.com/xml/ns/persistence/orm_1_0.xsd">
+
+    <!--
+      Named query to fetch customer(s) based on name and complaint type.
+      Usage: entityManager.createNamedQuery("getCustomerByCompliantType")
+                          .setParameter(1, customerName)
+                          .setParameter(2, compliantTypeId)
+    -->
+    <named-query name="getCustomerByCompliantType">
+        <query>
+            select c from CompliantEntity c 
+            where c.customerName = ?1 and c.compliantTypeId = ?2
+        </query>
+    </named-query>
+
+    <!--
+      Named query to fetch complaints within a given date range.
+      Usage: entityManager.createNamedQuery("getCompliantDetailsByDate")
+                          .setParameter(1, startDate)
+                          .setParameter(2, endDate)
+    -->
+    <named-query name="getCompliantDetailsByDate">
+        <query>
+            select c from CompliantEntity c 
+            where c.dateOfIncidence between ?1 and ?2
+        </query>
+    </named-query>
+
+</entity-mappings>

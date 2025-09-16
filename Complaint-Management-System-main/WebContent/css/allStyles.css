@@ -1,0 +1,215 @@
+/* General body styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: lavender;
+    margin: 0;
+    padding: 0;
+}
+
+/* Centering content */
+.center {
+    text-align: center;
+    margin: 50px auto;
+    padding: 20px;
+    max-width: 800px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Headings */
+h2 {
+    text-decoration: underline;
+    font-size: 1.8em;
+    color: #333;
+}
+
+/* Form table */
+table {
+    width: 100%;
+    border-spacing: 10px;
+    margin: 20px 0;
+}
+
+/* Table rows */
+td {
+    padding: 8px;
+    vertical-align: middle;
+}
+
+/* Input fields */
+form input, form select {
+    padding: 8px;
+    width: 100%;
+    margin: 5px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Error messages */
+.error {
+    color: #ff0000;
+    font-style: italic;
+    font-size: 0.9em;
+}
+
+/* Submit button */
+input[type="submit"] {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1em;
+}
+
+input[type="submit"]:hover {
+    background-color: #45a049;
+}
+
+/* Home link */
+a {
+    color: #007bff;
+    text-decoration: none;
+    font-size: 1.1em;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    table, input[type="submit"], form {
+        width: 100%;
+    }
+    td {
+        display: block;
+        width: 100%;
+    }
+    input[type="submit"] {
+        width: 100%;
+    }
+}
+
+/* ================================
+   Search & Pagination
+   ================================ */
+   .search-box {
+    width: 60%;
+    padding: 8px 12px;
+    margin: 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1em;
+}
+
+/* Pagination Controls */
+.pagination {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.page-btn {
+    margin: 0 5px;
+    padding: 6px 12px;
+    background: #e0e0e0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.page-btn.active {
+    background: #6c5ce7;
+    color: white;
+}
+
+.page-btn:hover {
+    background: #b2bec3;
+}
+
+/* ================================
+   Styled Tables
+   ================================ */
+   .styled-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 1em;
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.styled-table thead tr {
+    background-color: #6c5ce7; /* purple header */
+    color: #ffffff;
+    text-align: center;
+    font-weight: bold;
+}
+
+.styled-table th,
+.styled-table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+.styled-table tbody tr:nth-child(even) {
+    background-color: #f3f3f3;
+}
+
+.styled-table tbody tr:hover {
+    background-color: #f1e8ff;
+    transition: background 0.3s ease;
+}
+
+/* Info message */
+.info-msg {
+    color: #007bff;
+    font-style: italic;
+    margin-top: 20px;
+}
+
+/* Reuse home button style */
+.btn-home {
+    display: inline-block;
+    background: #007bff;
+    color: white !important;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.btn-home:hover {
+    background: #0056b3;
+}
+
+/* ================================
+   Success Page Styling
+   ================================ */
+   .success-box {
+    border: 2px solid #28a745;
+    background-color: #eafbea;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    animation: fadeIn 0.7s ease-in-out;
+}
+
+.success-title {
+    color: #28a745;
+    font-size: 1.8em;
+    margin-bottom: 10px;
+}
+
+.success-msg {
+    font-size: 1.1em;
+    color: #333;
+    margin-bottom: 15px;
+}
